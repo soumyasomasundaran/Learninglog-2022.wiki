@@ -6,12 +6,13 @@
 
 
 ### Done:
-- Made a pull request to Pytest Documentation 
-- Wrote simple programs
+- Made pull request to Pytest Documentation 
+- Basic testing programs
+- Wrote tests for file programs 
  
  
 ### Todo:
-- Write tests for file programs 
+- Solve failed test case for punctuations without space Eg: **of,as** becoming **ofas** instead of **of as**
 
 ### Notes: 
 
