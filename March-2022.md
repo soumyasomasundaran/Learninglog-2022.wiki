@@ -3,6 +3,7 @@
 ### Resources:
 - [Documentation](https://docs.pytest.org/en/6.2.x/contents.html)
 - [Edurekha](https://www.youtube.com/watch?v=byaxg00Gf9I)
+- [Practices](https://www.nerdwallet.com/blog/engineering/5-pytest-best-practices/)
 - [Different imports in Python](https://realpython.com/absolute-vs-relative-python-imports/)
 
 ### Done:
