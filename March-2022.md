@@ -17,3 +17,10 @@
 
 ### Notes: 
 
+## 14-18 March 2022
+
+Done :
+- Published a blog
+- Finished Linear Algebra and Statistics course. [Here](https://www.commonlounge.com/discussion/6afda53cce974ddfbccc33893a2819b4)
+
+
