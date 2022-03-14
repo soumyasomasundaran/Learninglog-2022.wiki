@@ -12,15 +12,13 @@
 - Wrote tests for file programs 
  
  
-### Todo:
-- Solve failed test case for punctuations without space Eg: **of,as** becoming **ofas** instead of **of as**
-
-### Notes: 
-
 ## 14-18 March 2022
 
-Done :
-- Published a blog
-- Finished Linear Algebra and Statistics course. [Here](https://www.commonlounge.com/discussion/6afda53cce974ddfbccc33893a2819b4)
+08/03
 
+- Published a blog that was long overdue.
+- Finished Linear Algebra and Statistics course. [Here](https://www.commonlounge.com/discussion/6afda53cce974ddfbccc33893a2819b4).
+- Cloned and went through SA code.
+
+09/03
 
