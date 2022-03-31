@@ -1,4 +1,3 @@
-## **Questions:**
 
 **What is  TF/ IDF and why is it needed** 
 
