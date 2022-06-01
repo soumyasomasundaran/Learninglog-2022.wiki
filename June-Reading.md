@@ -1,8 +1,11 @@
- Test Driven Development in Python
+#  Test Driven Development in Python
 
-To Read: 
+ 
 - [Mocking in Python](https://www.toptal.com/python/an-introduction-to-mocking-in-python)
 
+# Other
 
 
-Read:
+
+- [Python for you and me: Few Chapters](https://pymbook.readthedocs.io/en/latest/)
+- [How To ask Questions](https://jvns.ca/blog/good-questions/)
